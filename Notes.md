@@ -1,3 +1,3 @@
-- There is no "queueing up" commands. Any commands that get added will try to cancel any commands that are using one of the former command's required subsystems
+- There is no "queueing up" commands. Any commands that get added will try to cancel any commands that are using one of the former command's required subsystems (use `CommandGroup` for this functionality)
 - Buttons are run in the opposite order in which they were added, meaning the newest-added gets run first
-- Interrupting a command will, by default, automatically call command.end()
+- Interrupting a command will, by default, automatically call `command.end()`
