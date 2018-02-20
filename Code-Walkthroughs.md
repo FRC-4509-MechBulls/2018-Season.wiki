@@ -1,4 +1,3 @@
-# Code Walkthroughs
 ### `command.execute()` returns false
 
 ~~~
